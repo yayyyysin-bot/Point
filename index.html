@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LightTop | خرید پوینت LightMC</title>
+
+<style>
+body{
+    margin:0;
+    font-family:tahoma,sans-serif;
+    background:#0d0d0d;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.logo{
+    font-size:55px;
+    color:#ffd700;
+    font-weight:bold;
+    text-shadow:0 0 20px #ffd700;
+}
+
+.subtitle{
+    color:#ffffff;
+    font-size:18px;
+}
+
+.ip{
+    background:#ffd700;
+    color:black;
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:10px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.ranks{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.rank{
+    width:250px;
+    background:#1a1a1a;
+    border:2px solid #ffd700;
+    border-radius:15px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 0 15px rgba(255,215,0,0.4);
+}
+
+.rank h2{
+    color:#ffd700;
+}
+
+.price{
+    font-size:24px;
+    font-weight:bold;
+    color:white;
+}
+
+.buy{
+    margin-top:15px;
+    background:#ffd700;
+    color:black;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.support{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.support h2{
+    color:#ffd700;
+}
+
+.support p{
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚡ LightMc</div>
+    <div class="subtitle">خرید پوینت سرور LightMC</div>
+    <div class="ip">IP : lighttop.ir</div>
+</header>
+
+<section class="ranks">
+
+<div class="rank">
+<h2>20k point</h2>
+<div class="price">500t</div>
+<button class="buy">خرید</button>
+</div>
+
+<div class="rank">
+<h2>15k point</h2>
+<div class="price">400t</div>
+<button class="buy">خرید</button>
+</div>
+
+<div class="rank">
+<h2>10k point</h2>
+<div class="price">300T</div>
+<button class="buy">خرید</button>
+</div>
+
+<div class="rank">
+<h2>5k point</h2>
+<div class="price">200T</div>
+<button class="buy">خرید</button>
+</div>
+
+<div class="rank">
+<h2>3k point</h2>
+<div class="price">100T</div>
+<button class="buy">خرید</button>
+</div>
+
+<div class="rank">
+<h2>1k point</h2>
+<div class="price">50T</div>
+<button class="buy">خرید</button>
+</div>
+
+</section>
+
+<section class="support">
+<h2>📞 پشتیبانی روبیکا</h2>
+<p>@yasin_fcfc</p>
+<p>@mahradrtx</p>
+</section>
+  <div id="buyModal" class="modal">
+  <div class="modal-content">
+    <h2>خرید رنک</h2>
+    <p>برای خرید پوینت در روبیکا پیام دهید:</p>
+    <p>@yasin_fcfc</p>
+    <p>@mahradrtx</p>
+    <button onclick="closeModal()">بستن</button>
+  </div>
+  </div>
+<div class="hamburger" onclick="toggleMenu()">
+  <div></div>
+  <div></div>
+  <div></div>
+
+  <script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("open");
+}
+</script>
+  
+<script>
+const modal = document.getElementById("buyModal");
+
+document.querySelectorAll(".buy").forEach(btn=>{
+  btn.onclick = () => {
+    modal.classList.add("show");
+  }
+});
+
+function closeModal(){
+  modal.classList.remove("show");
+}
+</script>
+  <style>
+body{
+    margin:0;
+    font-family:tahoma,sans-serif;
+    background:#0d0d0d;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.logo{
+    font-size:55px;
+    color:#ffd700;
+    font-weight:bold;
+    text-shadow:0 0 20px #ffd700;
+}
+
+.subtitle{
+    font-size:18px;
+}
+
+.ip{
+    background:#ffd700;
+    color:black;
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:10px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.ranks{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.rank{
+    width:250px;
+    background:#1a1a1a;
+    border:2px solid #ffd700;
+    border-radius:15px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+
+.rank h2{
+    color:#ffd700;
+}
+
+.price{
+    font-size:24px;
+}
+
+.buy{
+    margin-top:15px;
+    background:#ffd700;
+    color:black;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* ===== مودال انیمیشنی ===== */
+.modal{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    opacity:0;
+    visibility:hidden;
+    transition:0.3s ease;
+}
+    .hamburger {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  width: 35px;
+  cursor: pointer;
+  z-index: 1000;
+
+</body>
+</html>
